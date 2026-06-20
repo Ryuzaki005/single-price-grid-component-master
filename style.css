@@ -1,0 +1,281 @@
+/* ============================================
+   Design Tokens
+   ============================================ */
+
+:root {
+    /* Colors */
+    --color-primary-teal: hsl(179, 62%, 43%);
+    --color-primary-green: hsl(71, 73%, 54%);
+    --color-neutral-teal-light: hsl(204, 43%, 93%);
+    --color-neutral-gray: hsl(218, 22%, 67%);
+    --color-white: #ffffff;
+
+    /* Why Us background — slightly lighter/muted teal */
+    --color-teal-dark-muted: hsl(179, 60%, 48%);
+
+    /* Component Tokens */
+    --card-radius: 8px;
+    --card-shadow: 0 15px 30px 0 hsla(0, 0%, 0%, 0.15);
+    --btn-radius: 4px;
+    --btn-height: 40px;
+    --btn-shadow: 0 8px 2px 0 hsla(0, 0%, 0%, 0.08);
+
+    /* Spacing */
+    --space-card-padding-h: 25px;
+    --space-card-padding-v: 25px;
+}
+
+/* ============================================
+   Reset & Base
+   ============================================ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Karla", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: var(--color-neutral-teal-light);
+    color: var(--color-neutral-gray);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+/* ============================================
+   Card — Outer Container
+   ============================================ */
+
+.card {
+    max-width: 635px;
+    width: 100%;
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+}
+
+/* ============================================
+   Zone A — Hero Section
+   ============================================ */
+
+.hero {
+    background-color: var(--color-white);
+    padding: 25px var(--space-card-padding-h) 30px;
+}
+
+.hero h1 {
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-primary-teal);
+    margin-bottom: 15px;
+}
+
+.hero .guarantee {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--color-primary-green);
+    margin-bottom: 15px;
+}
+
+.hero .description {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--color-neutral-gray);
+}
+
+/* ============================================
+   Bottom Grid — Zones B & C
+   ============================================ */
+
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================
+   Zone B — Pricing Section
+   ============================================ */
+
+.pricing {
+    background-color: var(--color-primary-teal);
+    padding: var(--space-card-padding-v) var(--space-card-padding-h);
+}
+
+.pricing h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-white);
+    margin-bottom: 15px;
+}
+
+.pricing .price {
+    margin-bottom: 10px;
+}
+
+.pricing .price .amount {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-white);
+    vertical-align: middle;
+}
+
+.pricing .price .period {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--color-white);
+    opacity: 0.7;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+.pricing .tagline {
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--color-white);
+    margin-bottom: 25px;
+}
+
+/* ============================================
+   CTA Button
+   ============================================ */
+
+.cta {
+    display: block;
+    width: 100%;
+    height: var(--btn-height);
+    border: none;
+    border-radius: var(--btn-radius);
+    background-color: var(--color-primary-green);
+    color: var(--color-white);
+    font-family: "Karla", sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: var(--btn-shadow);
+    transition: background-color 0.15s ease;
+}
+
+.cta:hover {
+    background-color: hsl(71, 73%, 64%);
+}
+
+.cta:focus-visible {
+    outline: 2px solid hsl(228, 45%, 44%);
+    outline-offset: 2px;
+}
+
+.cta:active {
+    background-color: hsl(71, 73%, 44%);
+    box-shadow: inset 0 2px 4px 0 hsla(0, 0%, 0%, 0.15);
+}
+
+/* ============================================
+   Zone C — Why Us Section
+   ============================================ */
+
+.why-us {
+    background-color: var(--color-teal-dark-muted);
+    padding: var(--space-card-padding-v) var(--space-card-padding-h);
+}
+
+.why-us h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--color-white);
+    margin-bottom: 15px;
+}
+
+.why-us ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.why-us li {
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.75;
+    color: var(--color-white);
+    opacity: 0.85;
+}
+
+/* ============================================
+   Footer / Attribution
+   ============================================ */
+
+.attribution {
+    margin-top: 30px;
+}
+
+.attribution a:focus-visible {
+    outline: 0.6px solid hsl(228, 45%, 44%);
+    outline-offset: 2px;
+}
+
+/* ============================================
+   Responsive — Desktop (≥ 640px)
+   ============================================ */
+
+@media (min-width: 640px) {
+    :root {
+        --space-card-padding-h: 40px;
+        --space-card-padding-v: 30px;
+        --btn-height: 48px;
+    }
+
+    body {
+        padding: 40px 20px;
+    }
+
+    .hero {
+        padding: 25px var(--space-card-padding-h) 30px;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero .guarantee {
+        font-size: 1rem;
+    }
+
+    /* Bottom grid: Zones B & C side by side */
+    .card {
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+
+    .hero {
+        width: 100%;
+    }
+
+    .pricing,
+    .why-us {
+        width: 50%;
+        flex-shrink: 0;
+    }
+
+    .pricing {
+        border-right: 1px solid hsla(0, 0%, 100%, 0.15);
+    }
+}
